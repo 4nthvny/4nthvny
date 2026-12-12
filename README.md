@@ -1,4 +1,3 @@
-# Hi, I'm Anthony 👋
 ![4nthvny](./4nthvny-slot-loop.gif)
 
 ## About Me
